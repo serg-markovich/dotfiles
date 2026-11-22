@@ -21,6 +21,8 @@ This installs chezmoi, clones this repo, and applies every tracked config file t
 
 Sensitive files (SSH keys, tokens) are encrypted with [age](https://github.com/FiloSottile/age) via `chezmoi add --encrypt` before being committed — plaintext secrets never touch this repository.
 
+Repository docs for agents and context: [AGENTS.md](AGENTS.md), [CONTEXT.md](CONTEXT.md).
+
 ## Setting up SSH on a new machine
 
 Bootstrap uses `--keep-going`, so a missing `age` decryption key won't
