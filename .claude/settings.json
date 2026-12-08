@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(~/.secrets)",
+      "Read(~/.config/chezmoi/key.txt)",
+      "Read(~/.ssh/id_ed25519)"
+    ]
+  }
+}

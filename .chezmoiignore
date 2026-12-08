@@ -1,2 +1,13 @@
 .secrets
 install.sh
+# repo meta and tooling: never apply to $HOME
+README.md
+AGENTS.md
+CLAUDE.md
+CONTEXT.md
+opencode.json
+docs
+scripts
+packages-apt.txt
+packages-snap.txt
+vscode-extensions.txt
