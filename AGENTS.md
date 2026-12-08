@@ -10,10 +10,10 @@ no build, no tests, no package manager. Secrets are age-encrypted.
 - Never drop the executable bit on `install.sh` or `scripts/check-hardcoded-paths.sh`.
 - Never remove `.chezmoiignore` entries: repo meta (`README.md`, `AGENTS.md`, `docs/`, ...) must not land in `$HOME`; `install.sh` and `.secrets` must not be applied.
 - Never run `chezmoi apply` or `install.sh` on the real machine unless asked.
-- Do not add `package.json`, bundlers, `make` targets, or test frameworks.
+- Do not add `package.json`, bundlers, test frameworks, or Make targets beyond `verify`.
 
 ## Commands
-- Lint (the CI gate): `pre-commit run --all-files` (hardcoded-path check + gitleaks)
+- Verify (the CI gate): `make verify` (= `pre-commit run --all-files`: hardcoded-path check + gitleaks)
 - Preview: `chezmoi diff` · Apply: `chezmoi apply` (only when asked)
 - Manage files: `chezmoi edit ~/.zshrc` · `chezmoi add ~/.file` · `chezmoi add --encrypt ~/.ssh/id_ed25519`
 - Bootstrap: `./install.sh` → `chezmoi init --apply --keep-going serg-markovich`
@@ -30,7 +30,7 @@ no build, no tests, no package manager. Secrets are age-encrypted.
 - `verify-bootstrap.yml` runs `install.sh`: changing its flags (`--keep-going`) requires updating the workflow.
 
 ## Done means
-- `pre-commit run --all-files` passes.
+- `make verify` passes.
 
 ## Context
 Read `CONTEXT.md` before planning, multi-file changes, or any task touching
@@ -43,5 +43,5 @@ After work that changes state, update §Now / §Next.
 - Docs and commits in English. Conventional Commits (`feat:`, `fix:`, `docs:`, `ci:`, `chore:`).
 - Never read, print, or commit `.env`, keys, or tokens.
 - Small, scoped changes; do not refactor unrelated code.
-- Behavior change → add or update a test; user-visible change → update docs.
+- Behavior change → add or update a test where the repo has tests; user-visible change → update docs.
 - Do not push, merge, tag, or release unless asked. Cloud/remote session: work on a branch, open a PR.
