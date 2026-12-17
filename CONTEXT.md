@@ -1,7 +1,8 @@
 # dotfiles — context
 
-## Now (2026-12-08)
-MAINTENANCE. Working bootstrap and CI; changed on demand.
+## Now
+FROZEN (maintenance only): working bootstrap and CI; changed on demand. Also links the owner's Claude Code
+skills from `_hub` into `~/.claude/skills/` (`/day-start`, `/day-end`).
 
 ## Next
 - [ ] `packages-apt.txt` was captured on an older Ubuntu: likely broken on 24.04 (`libaio1` → `libaio1t64`, `linux-generic-hwe-22.04`, `libllvm13`).
