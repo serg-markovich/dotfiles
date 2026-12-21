@@ -15,7 +15,7 @@ This installs chezmoi, clones this repo, and applies every tracked config file t
 - **Shell**: `.zshrc` — aliases, prompt, environment variables
 - **Git**: global `.gitconfig` and `.gitignore_global`
 - **VS Code**: `settings.json` and a full extensions list (`vscode-extensions.txt`)
-- **Claude Code**: user-level skills `/day-start` and `/day-end` as symlinks into `~/projects/_hub/.claude/skills/`
+- **Claude Code**: `~/.claude/CLAUDE.md` as a symlink to `~/projects/_hub/context/global-claude.md`
   (dangling until `_hub` is cloned)
 - **Secrets safety**: every commit is scanned locally by a gitleaks pre-commit hook
 
@@ -23,7 +23,7 @@ This installs chezmoi, clones this repo, and applies every tracked config file t
 
 Sensitive files (SSH keys, tokens) are encrypted with [age](https://github.com/FiloSottile/age) via `chezmoi add --encrypt` before being committed — plaintext secrets never touch this repository.
 
-Repository docs for agents and context: [AGENTS.md](AGENTS.md), [CONTEXT.md](CONTEXT.md).
+Repository docs: rules for Claude [CLAUDE.md](CLAUDE.md), plan [docs/plan.md](docs/plan.md), decisions [docs/decisions.md](docs/decisions.md).
 
 ## Setting up SSH on a new machine
 
