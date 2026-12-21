@@ -15,7 +15,7 @@ This installs chezmoi, clones this repo, and applies every tracked config file t
 - **Shell**: `.zshrc` — aliases, prompt, environment variables
 - **Git**: global `.gitconfig` and `.gitignore_global`
 - **VS Code**: `settings.json` and a full extensions list (`vscode-extensions.txt`)
-- **Claude Code**: `~/.claude/CLAUDE.md` as a symlink to `~/projects/_hub/context/global-claude.md`
+- **Claude Code**: `~/.claude/CLAUDE.md` as a symlink to `~/projects/_hub/docs/context/global-claude.md`
   (dangling until `_hub` is cloned)
 - **Secrets safety**: every commit is scanned locally by a gitleaks pre-commit hook
 

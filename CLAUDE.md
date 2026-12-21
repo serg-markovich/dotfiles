@@ -19,7 +19,7 @@ no build, no tests, no package manager. Secrets are age-encrypted.
 - Bootstrap: `./install.sh` → `chezmoi init --apply --keep-going serg-markovich`
 
 ## Where things live
-- Managed files at repo root: `dot_zshrc`, `dot_gitconfig`, `dot_gitignore_global`, `private_dot_config/...` (VS Code settings), `private_dot_ssh/` (public key + age-encrypted private key), `private_dot_claude/` (symlink `~/.claude/CLAUDE.md` → `_hub/context/global-claude.md`; `private_` keeps `~/.claude` at 0700).
+- Managed files at repo root: `dot_zshrc`, `dot_gitconfig`, `dot_gitignore_global`, `private_dot_config/...` (VS Code settings), `private_dot_ssh/` (public key + age-encrypted private key), `private_dot_claude/` (symlink `~/.claude/CLAUDE.md` → `_hub/docs/context/global-claude.md`; `private_` keeps `~/.claude` at 0700).
 - Naming: `dot_` → `.file`, `private_` → mode 0600, `encrypted_` → age-decrypted on apply, `.tmpl` → Go template.
 - `.chezmoi.toml.tmpl` — age identity/recipient; `.chezmoiignore` — what is not applied.
 - `packages-*.txt`, `vscode-extensions.txt` — reference snapshots, not applied automatically.
